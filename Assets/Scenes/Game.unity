@@ -1222,6 +1222,7 @@ GameObject:
   - component: {fileID: 511107360}
   - component: {fileID: 511107363}
   - component: {fileID: 511107359}
+  - component: {fileID: 511107364}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -1328,6 +1329,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ScoreHUD
   scoreText: {fileID: 839418091}
   scoreFormat: 'Puntos: {0}'
+--- !u!114 &511107364
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 511107358}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59114fb4172d6c440916e6d49649639a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JuegoMEnu
 --- !u!43 &533440624
 Mesh:
   m_ObjectHideFlags: 0
@@ -2932,10 +2945,10 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 551800613}
-        m_TargetAssemblyTypeName: VictoryManager, Assembly-CSharp
-        m_MethodName: LoadMainMenu
-        m_Mode: 5
+      - m_Target: {fileID: 511107364}
+        m_TargetAssemblyTypeName: JuegoMEnu, Assembly-CSharp
+        m_MethodName: Menu
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine

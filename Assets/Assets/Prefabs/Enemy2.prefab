@@ -131,7 +131,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5d189ada356f2b4dbeb6eac15d7225f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyReward
-  pointsOnDeath: 100
+  pointsOnDeath: 75
 --- !u!114 &1491822381329411594
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -144,7 +144,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e941f2d949378a4ba7d6247d682f8b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  maxHealth: 100
+  maxHealth: 75
   destroyOnDeath: 1
   destroyDelay: 0
 --- !u!54 &4936969438766341337

@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 2455870777147945860}
   - component: {fileID: 7322983146378187515}
   - component: {fileID: 8836039544240083362}
+  - component: {fileID: 5639494922191688932}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -193,3 +194,16 @@ MonoBehaviour:
   maxHealth: 100
   destroyOnDeath: 1
   destroyDelay: 0
+--- !u!114 &5639494922191688932
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6490011103067441648}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5d189ada356f2b4dbeb6eac15d7225f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyReward
+  pointsOnDeath: 100

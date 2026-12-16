@@ -49,4 +49,11 @@ public class Health : MonoBehaviour
             Destroy(gameObject, destroyDelay);
         }
     }
+
+    public void SetMaxHealth(float newMaxHealth, bool refillHealth = true)
+    {
+        maxHealth = Mathf.Max(1f, newMaxHealth);
+        CurrentHealth = refillHealth ? maxHealth : Mathf.Min(CurrentHealth, maxHealth);
+        OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
+    }
 }
